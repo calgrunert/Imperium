@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-parchment: #efe6d2;
+  --color-parchment-dark: #e2d5b8;
+  --color-ink: #2e2419;
+  --color-imperial: #8f1d1b;
+  --color-gold: #c9982f;
+  --font-display: "Cinzel", "Trajan Pro", Georgia, serif;
+}
+
+body {
+  background: var(--color-parchment);
+  color: var(--color-ink);
+}

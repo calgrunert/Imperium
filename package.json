@@ -1,0 +1,23 @@
+{
+  "name": "imperium",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @imperium/web dev",
+    "build": "pnpm --filter @imperium/web build",
+    "test": "vitest run",
+    "typecheck": "pnpm -r typecheck",
+    "config:build": "pnpm --filter @imperium/config build:config",
+    "art:build": "pnpm --filter @imperium/art build:art"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}
