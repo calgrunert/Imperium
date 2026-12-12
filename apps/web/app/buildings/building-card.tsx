@@ -5,14 +5,15 @@ import type { BuildingStage } from "@imperium/config";
 import { visualStage } from "@imperium/rules";
 
 interface Props {
-  id: string;
   name: string;
   basedOn: string;
   maxLevel: number;
   stages: BuildingStage[];
+  /** Picture path for each stage, in the same order as stages. */
+  images: string[];
 }
 
-export function BuildingCard({ id, name, basedOn, maxLevel, stages }: Props) {
+export function BuildingCard({ name, basedOn, maxLevel, stages, images }: Props) {
   const [level, setLevel] = useState(maxLevel);
   const current = visualStage(level, maxLevel);
 
@@ -25,7 +26,7 @@ export function BuildingCard({ id, name, basedOn, maxLevel, stages }: Props) {
         </span>
       </header>
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-        {stages.map((s) => {
+        {stages.map((s, i) => {
           const active = s.stage === current;
           return (
             <button
@@ -36,8 +37,8 @@ export function BuildingCard({ id, name, basedOn, maxLevel, stages }: Props) {
                 active ? "border-gold bg-parchment-dark" : "border-transparent opacity-70 hover:opacity-100"
               }`}
             >
-              {/* Plain img: these are static SVG files. */}
-              <img src={`/buildings/${id}-${s.stage}.svg`} alt={`${name}: ${s.name}`} className="w-full" />
+              {/* Plain img: these are static files in /public/buildings. */}
+              <img src={images[i]} alt={`${name}: ${s.name}`} className="w-full" />
               <div className="px-1 pb-1 text-sm">
                 <div className="font-semibold">{s.name}</div>
                 <div className="text-ink/60">
