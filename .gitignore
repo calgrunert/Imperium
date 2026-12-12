@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+dist
+coverage
+.env
+.env.*
+!.env.example
+.vercel
+*.tsbuildinfo
+.DS_Store
+# Caleb's design spreadsheets stay out of the public repo for now.
+# Put copies here locally, then run `pnpm config:build`.
+design/*.xlsx
+design/*.pdf
+next-env.d.ts

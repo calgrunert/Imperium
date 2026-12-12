@@ -1,0 +1,16 @@
+{
+  "name": "@imperium/art",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "build:art": "tsx scripts/build-art.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@imperium/config": "workspace:*"
+  }
+}

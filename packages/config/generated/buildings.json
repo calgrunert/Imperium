@@ -1,0 +1,4124 @@
+{
+  "generatedFrom": [
+    "building_scoresheet.xlsx",
+    "forum.xlsx",
+    "infirmary.xlsx",
+    "shrine_temple.xlsx",
+    "speculatorium.xlsx",
+    "wall.xlsx",
+    "warehouse_bibliotheca.xlsx"
+  ],
+  "buildings": [
+    {
+      "id": "praetorium",
+      "name": "Praetorium",
+      "basedOn": "Headquarters",
+      "category": "civic",
+      "maxLevel": 30,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Command tent",
+          "fromLevel": 1,
+          "toLevel": 7
+        },
+        {
+          "stage": 2,
+          "name": "Timber headquarters",
+          "fromLevel": 8,
+          "toLevel": 15
+        },
+        {
+          "stage": 3,
+          "name": "Stone praetorium",
+          "fromLevel": 16,
+          "toLevel": 22
+        },
+        {
+          "stage": 4,
+          "name": "Marble praetorium",
+          "fromLevel": 23,
+          "toLevel": 30
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 0,
+          "brick": 0,
+          "iron": 0,
+          "pop": 1,
+          "buildSeconds": 24,
+          "hitPoints": 3,
+          "points": 10,
+          "extras": {}
+        },
+        {
+          "level": 2,
+          "wood": 560,
+          "brick": 600,
+          "iron": 520,
+          "pop": 1,
+          "buildSeconds": 96,
+          "hitPoints": 3,
+          "points": 12,
+          "extras": {}
+        },
+        {
+          "level": 3,
+          "wood": 800,
+          "brick": 1040,
+          "iron": 720,
+          "pop": 1,
+          "buildSeconds": 144,
+          "hitPoints": 4,
+          "points": 14,
+          "extras": {}
+        },
+        {
+          "level": 4,
+          "wood": 1120,
+          "brick": 1200,
+          "iron": 1040,
+          "pop": 1,
+          "buildSeconds": 240,
+          "hitPoints": 4,
+          "points": 17,
+          "extras": {}
+        },
+        {
+          "level": 5,
+          "wood": 1520,
+          "brick": 1600,
+          "iron": 1440,
+          "pop": 1,
+          "buildSeconds": 336,
+          "hitPoints": 4,
+          "points": 21,
+          "extras": {}
+        },
+        {
+          "level": 6,
+          "wood": 1840,
+          "brick": 2000,
+          "iron": 1680,
+          "pop": 2,
+          "buildSeconds": 432,
+          "hitPoints": 5,
+          "points": 25,
+          "extras": {}
+        },
+        {
+          "level": 7,
+          "wood": 2240,
+          "brick": 2400,
+          "iron": 2080,
+          "pop": 2,
+          "buildSeconds": 576,
+          "hitPoints": 5,
+          "points": 30,
+          "extras": {}
+        },
+        {
+          "level": 8,
+          "wood": 3040,
+          "brick": 3200,
+          "iron": 2880,
+          "pop": 2,
+          "buildSeconds": 720,
+          "hitPoints": 6,
+          "points": 36,
+          "extras": {}
+        },
+        {
+          "level": 9,
+          "wood": 3840,
+          "brick": 4000,
+          "iron": 3680,
+          "pop": 3,
+          "buildSeconds": 864,
+          "hitPoints": 6,
+          "points": 43,
+          "extras": {}
+        },
+        {
+          "level": 10,
+          "wood": 4480,
+          "brick": 4800,
+          "iron": 4160,
+          "pop": 3,
+          "buildSeconds": 1008,
+          "hitPoints": 7,
+          "points": 52,
+          "extras": {}
+        },
+        {
+          "level": 11,
+          "wood": 6080,
+          "brick": 6400,
+          "iron": 5760,
+          "pop": 3,
+          "buildSeconds": 1200,
+          "hitPoints": 8,
+          "points": 62,
+          "extras": {}
+        },
+        {
+          "level": 12,
+          "wood": 7200,
+          "brick": 8000,
+          "iron": 6400,
+          "pop": 4,
+          "buildSeconds": 1440,
+          "hitPoints": 9,
+          "points": 74,
+          "extras": {}
+        },
+        {
+          "level": 13,
+          "wood": 11200,
+          "brick": 12000,
+          "iron": 10400,
+          "pop": 5,
+          "buildSeconds": 1680,
+          "hitPoints": 9,
+          "points": 89,
+          "extras": {}
+        },
+        {
+          "level": 14,
+          "wood": 15200,
+          "brick": 16000,
+          "iron": 14400,
+          "pop": 5,
+          "buildSeconds": 2160,
+          "hitPoints": 10,
+          "points": 107,
+          "extras": {}
+        },
+        {
+          "level": 15,
+          "wood": 18400,
+          "brick": 20000,
+          "iron": 16000,
+          "pop": 7,
+          "buildSeconds": 2880,
+          "hitPoints": 11,
+          "points": 128,
+          "extras": {}
+        },
+        {
+          "level": 16,
+          "wood": 21600,
+          "brick": 24000,
+          "iron": 17600,
+          "pop": 8,
+          "buildSeconds": 4320,
+          "hitPoints": 13,
+          "points": 154,
+          "extras": {}
+        },
+        {
+          "level": 17,
+          "wood": 24800,
+          "brick": 28000,
+          "iron": 19200,
+          "pop": 9,
+          "buildSeconds": 5760,
+          "hitPoints": 14,
+          "points": 185,
+          "extras": {}
+        },
+        {
+          "level": 18,
+          "wood": 28000,
+          "brick": 32000,
+          "iron": 20800,
+          "pop": 10,
+          "buildSeconds": 8640,
+          "hitPoints": 15,
+          "points": 222,
+          "extras": {}
+        },
+        {
+          "level": 19,
+          "wood": 30400,
+          "brick": 36000,
+          "iron": 22400,
+          "pop": 12,
+          "buildSeconds": 11520,
+          "hitPoints": 17,
+          "points": 266,
+          "extras": {}
+        },
+        {
+          "level": 20,
+          "wood": 32000,
+          "brick": 40000,
+          "iron": 24000,
+          "pop": 15,
+          "buildSeconds": 14400,
+          "hitPoints": 18,
+          "points": 319,
+          "extras": {}
+        },
+        {
+          "level": 21,
+          "wood": 33600,
+          "brick": 44000,
+          "iron": 25600,
+          "pop": 17,
+          "buildSeconds": 17280,
+          "hitPoints": 20,
+          "points": 373,
+          "extras": {}
+        },
+        {
+          "level": 22,
+          "wood": 35200,
+          "brick": 48000,
+          "iron": 27200,
+          "pop": 19,
+          "buildSeconds": 20160,
+          "hitPoints": 22,
+          "points": 460,
+          "extras": {}
+        },
+        {
+          "level": 23,
+          "wood": 36800,
+          "brick": 52000,
+          "iron": 28800,
+          "pop": 23,
+          "buildSeconds": 23040,
+          "hitPoints": 24,
+          "points": 552,
+          "extras": {}
+        },
+        {
+          "level": 24,
+          "wood": 38400,
+          "brick": 56000,
+          "iron": 30400,
+          "pop": 27,
+          "buildSeconds": 25920,
+          "hitPoints": 27,
+          "points": 662,
+          "extras": {}
+        },
+        {
+          "level": 25,
+          "wood": 40000,
+          "brick": 60000,
+          "iron": 32000,
+          "pop": 31,
+          "buildSeconds": 28800,
+          "hitPoints": 30,
+          "points": 795,
+          "extras": {}
+        },
+        {
+          "level": 26,
+          "wood": 42400,
+          "brick": 64000,
+          "iron": 33600,
+          "pop": 37,
+          "buildSeconds": 31680,
+          "hitPoints": 33,
+          "points": 954,
+          "extras": {}
+        },
+        {
+          "level": 27,
+          "wood": 44800,
+          "brick": 68000,
+          "iron": 35200,
+          "pop": 43,
+          "buildSeconds": 34560,
+          "hitPoints": 36,
+          "points": 1145,
+          "extras": {}
+        },
+        {
+          "level": 28,
+          "wood": 47200,
+          "brick": 72000,
+          "iron": 36800,
+          "pop": 51,
+          "buildSeconds": 37440,
+          "hitPoints": 39,
+          "points": 1374,
+          "extras": {}
+        },
+        {
+          "level": 29,
+          "wood": 49600,
+          "brick": 76000,
+          "iron": 38400,
+          "pop": 59,
+          "buildSeconds": 40320,
+          "hitPoints": 43,
+          "points": 1648,
+          "extras": {}
+        },
+        {
+          "level": 30,
+          "wood": 52000,
+          "brick": 80000,
+          "iron": 40000,
+          "pop": 69,
+          "buildSeconds": 43200,
+          "hitPoints": 48,
+          "points": 1978,
+          "extras": {}
+        }
+      ]
+    },
+    {
+      "id": "campus_martius",
+      "name": "Campus Martius",
+      "basedOn": "Rally Point",
+      "category": "military",
+      "maxLevel": 5,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Muster field",
+          "fromLevel": 1,
+          "toLevel": 1
+        },
+        {
+          "stage": 2,
+          "name": "Drill ground",
+          "fromLevel": 2,
+          "toLevel": 2
+        },
+        {
+          "stage": 3,
+          "name": "Parade ground",
+          "fromLevel": 3,
+          "toLevel": 3
+        },
+        {
+          "stage": 4,
+          "name": "Field of Mars",
+          "fromLevel": 4,
+          "toLevel": 5
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 40,
+          "brick": 80,
+          "iron": 40,
+          "pop": 1,
+          "buildSeconds": 24,
+          "hitPoints": 3,
+          "points": 2,
+          "extras": {}
+        },
+        {
+          "level": 2,
+          "wood": 80,
+          "brick": 120,
+          "iron": 120,
+          "pop": 1,
+          "buildSeconds": 240,
+          "hitPoints": 3,
+          "points": 2,
+          "extras": {}
+        },
+        {
+          "level": 3,
+          "wood": 2000,
+          "brick": 2000,
+          "iron": 2400,
+          "pop": 3,
+          "buildSeconds": 23040,
+          "hitPoints": 4,
+          "points": 3,
+          "extras": {}
+        },
+        {
+          "level": 4,
+          "wood": 3840,
+          "brick": 5760,
+          "iron": 7040,
+          "pop": 7,
+          "buildSeconds": 46080,
+          "hitPoints": 4,
+          "points": 3,
+          "extras": {}
+        },
+        {
+          "level": 5,
+          "wood": 8320,
+          "brick": 11520,
+          "iron": 16000,
+          "pop": 16,
+          "buildSeconds": 69120,
+          "hitPoints": 4,
+          "points": 4,
+          "extras": {}
+        }
+      ]
+    },
+    {
+      "id": "castra",
+      "name": "Castra",
+      "basedOn": "Barracks",
+      "category": "military",
+      "maxLevel": 25,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Tent camp",
+          "fromLevel": 1,
+          "toLevel": 6
+        },
+        {
+          "stage": 2,
+          "name": "Timber barracks",
+          "fromLevel": 7,
+          "toLevel": 12
+        },
+        {
+          "stage": 3,
+          "name": "Stone barracks",
+          "fromLevel": 13,
+          "toLevel": 18
+        },
+        {
+          "stage": 4,
+          "name": "Legionary fortress",
+          "fromLevel": 19,
+          "toLevel": 25
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 320,
+          "brick": 400,
+          "iron": 480,
+          "pop": 7,
+          "buildSeconds": 48,
+          "hitPoints": 3,
+          "points": 16,
+          "extras": {}
+        },
+        {
+          "level": 2,
+          "wood": 384,
+          "brick": 480,
+          "iron": 576,
+          "pop": 1,
+          "buildSeconds": 120,
+          "hitPoints": 3,
+          "points": 19,
+          "extras": {}
+        },
+        {
+          "level": 3,
+          "wood": 464,
+          "brick": 576,
+          "iron": 688,
+          "pop": 2,
+          "buildSeconds": 192,
+          "hitPoints": 4,
+          "points": 23,
+          "extras": {}
+        },
+        {
+          "level": 4,
+          "wood": 560,
+          "brick": 608,
+          "iron": 824,
+          "pop": 2,
+          "buildSeconds": 264,
+          "hitPoints": 4,
+          "points": 28,
+          "extras": {}
+        },
+        {
+          "level": 5,
+          "wood": 672,
+          "brick": 824,
+          "iron": 992,
+          "pop": 3,
+          "buildSeconds": 336,
+          "hitPoints": 4,
+          "points": 33,
+          "extras": {}
+        },
+        {
+          "level": 6,
+          "wood": 1440,
+          "brick": 1600,
+          "iron": 1760,
+          "pop": 2,
+          "buildSeconds": 408,
+          "hitPoints": 5,
+          "points": 40,
+          "extras": {}
+        },
+        {
+          "level": 7,
+          "wood": 1760,
+          "brick": 1920,
+          "iron": 2080,
+          "pop": 4,
+          "buildSeconds": 480,
+          "hitPoints": 5,
+          "points": 48,
+          "extras": {}
+        },
+        {
+          "level": 8,
+          "wood": 2080,
+          "brick": 2320,
+          "iron": 2480,
+          "pop": 4,
+          "buildSeconds": 576,
+          "hitPoints": 6,
+          "points": 57,
+          "extras": {}
+        },
+        {
+          "level": 9,
+          "wood": 2480,
+          "brick": 2800,
+          "iron": 2960,
+          "pop": 5,
+          "buildSeconds": 672,
+          "hitPoints": 6,
+          "points": 69,
+          "extras": {}
+        },
+        {
+          "level": 10,
+          "wood": 2960,
+          "brick": 3360,
+          "iron": 3520,
+          "pop": 6,
+          "buildSeconds": 768,
+          "hitPoints": 7,
+          "points": 83,
+          "extras": {}
+        },
+        {
+          "level": 11,
+          "wood": 4800,
+          "brick": 5600,
+          "iron": 6400,
+          "pop": 7,
+          "buildSeconds": 864,
+          "hitPoints": 8,
+          "points": 99,
+          "extras": {}
+        },
+        {
+          "level": 12,
+          "wood": 5760,
+          "brick": 6720,
+          "iron": 7680,
+          "pop": 9,
+          "buildSeconds": 960,
+          "hitPoints": 9,
+          "points": 119,
+          "extras": {}
+        },
+        {
+          "level": 13,
+          "wood": 6880,
+          "brick": 8080,
+          "iron": 9200,
+          "pop": 10,
+          "buildSeconds": 1200,
+          "hitPoints": 9,
+          "points": 143,
+          "extras": {}
+        },
+        {
+          "level": 14,
+          "wood": 8240,
+          "brick": 9680,
+          "iron": 11040,
+          "pop": 13,
+          "buildSeconds": 1440,
+          "hitPoints": 10,
+          "points": 171,
+          "extras": {}
+        },
+        {
+          "level": 15,
+          "wood": 9920,
+          "brick": 11600,
+          "iron": 13280,
+          "pop": 15,
+          "buildSeconds": 2160,
+          "hitPoints": 11,
+          "points": 205,
+          "extras": {}
+        },
+        {
+          "level": 16,
+          "wood": 16800,
+          "brick": 18400,
+          "iron": 20000,
+          "pop": 18,
+          "buildSeconds": 2880,
+          "hitPoints": 13,
+          "points": 247,
+          "extras": {}
+        },
+        {
+          "level": 17,
+          "wood": 17600,
+          "brick": 20000,
+          "iron": 20800,
+          "pop": 21,
+          "buildSeconds": 5760,
+          "hitPoints": 14,
+          "points": 296,
+          "extras": {}
+        },
+        {
+          "level": 18,
+          "wood": 18400,
+          "brick": 22400,
+          "iron": 21600,
+          "pop": 26,
+          "buildSeconds": 8640,
+          "hitPoints": 15,
+          "points": 355,
+          "extras": {}
+        },
+        {
+          "level": 19,
+          "wood": 19200,
+          "brick": 24800,
+          "iron": 22400,
+          "pop": 31,
+          "buildSeconds": 11520,
+          "hitPoints": 17,
+          "points": 426,
+          "extras": {}
+        },
+        {
+          "level": 20,
+          "wood": 20000,
+          "brick": 27200,
+          "iron": 23200,
+          "pop": 38,
+          "buildSeconds": 14400,
+          "hitPoints": 18,
+          "points": 511,
+          "extras": {}
+        },
+        {
+          "level": 21,
+          "wood": 20800,
+          "brick": 29600,
+          "iron": 24000,
+          "pop": 44,
+          "buildSeconds": 17280,
+          "hitPoints": 20,
+          "points": 613,
+          "extras": {}
+        },
+        {
+          "level": 22,
+          "wood": 21600,
+          "brick": 32800,
+          "iron": 25600,
+          "pop": 54,
+          "buildSeconds": 20160,
+          "hitPoints": 22,
+          "points": 736,
+          "extras": {}
+        },
+        {
+          "level": 23,
+          "wood": 22400,
+          "brick": 36000,
+          "iron": 27200,
+          "pop": 64,
+          "buildSeconds": 23040,
+          "hitPoints": 24,
+          "points": 883,
+          "extras": {}
+        },
+        {
+          "level": 24,
+          "wood": 23200,
+          "brick": 40000,
+          "iron": 28800,
+          "pop": 78,
+          "buildSeconds": 25920,
+          "hitPoints": 27,
+          "points": 1060,
+          "extras": {}
+        },
+        {
+          "level": 25,
+          "wood": 24000,
+          "brick": 44000,
+          "iron": 30400,
+          "pop": 92,
+          "buildSeconds": 28800,
+          "hitPoints": 30,
+          "points": 1272,
+          "extras": {}
+        }
+      ]
+    },
+    {
+      "id": "bibliotheca",
+      "name": "Bibliotheca",
+      "basedOn": "(new building)",
+      "category": "civic",
+      "maxLevel": 2,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Bibliotheca",
+          "fromLevel": 1,
+          "toLevel": 1
+        },
+        {
+          "stage": 2,
+          "name": "Collegium",
+          "fromLevel": 2,
+          "toLevel": 2
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 800,
+          "brick": 1000,
+          "iron": 800,
+          "pop": 8,
+          "buildSeconds": 1200,
+          "hitPoints": 5,
+          "points": 20,
+          "extras": {}
+        },
+        {
+          "level": 2,
+          "wood": 30000,
+          "brick": 36000,
+          "iron": 30000,
+          "pop": 50,
+          "buildSeconds": 18000,
+          "hitPoints": 30,
+          "points": 200,
+          "extras": {}
+        }
+      ]
+    },
+    {
+      "id": "infirmary",
+      "name": "Infirmary",
+      "basedOn": "Hospital",
+      "category": "military",
+      "maxLevel": 10,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Field tent",
+          "fromLevel": 1,
+          "toLevel": 2
+        },
+        {
+          "stage": 2,
+          "name": "Medical hut",
+          "fromLevel": 3,
+          "toLevel": 5
+        },
+        {
+          "stage": 3,
+          "name": "Valetudinarium",
+          "fromLevel": 6,
+          "toLevel": 7
+        },
+        {
+          "stage": 4,
+          "name": "Great valetudinarium",
+          "fromLevel": 8,
+          "toLevel": 10
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 40,
+          "brick": 64,
+          "iron": 24,
+          "pop": 2,
+          "buildSeconds": 144,
+          "hitPoints": 3,
+          "points": 15,
+          "extras": {
+            "beds": 200
+          }
+        },
+        {
+          "level": 2,
+          "wood": 80,
+          "brick": 128,
+          "iron": 48,
+          "pop": 3,
+          "buildSeconds": 240,
+          "hitPoints": 3,
+          "points": 18,
+          "extras": {
+            "beds": 258
+          }
+        },
+        {
+          "level": 3,
+          "wood": 160,
+          "brick": 256,
+          "iron": 96,
+          "pop": 3,
+          "buildSeconds": 480,
+          "hitPoints": 4,
+          "points": 22,
+          "extras": {
+            "beds": 334
+          }
+        },
+        {
+          "level": 4,
+          "wood": 320,
+          "brick": 512,
+          "iron": 192,
+          "pop": 4,
+          "buildSeconds": 720,
+          "hitPoints": 4,
+          "points": 26,
+          "extras": {
+            "beds": 430
+          }
+        },
+        {
+          "level": 5,
+          "wood": 800,
+          "brick": 1280,
+          "iron": 480,
+          "pop": 5,
+          "buildSeconds": 1440,
+          "hitPoints": 4,
+          "points": 31,
+          "extras": {
+            "beds": 556
+          }
+        },
+        {
+          "level": 6,
+          "wood": 1600,
+          "brick": 2560,
+          "iron": 960,
+          "pop": 7,
+          "buildSeconds": 2880,
+          "hitPoints": 5,
+          "points": 37,
+          "extras": {
+            "beds": 718
+          }
+        },
+        {
+          "level": 7,
+          "wood": 3200,
+          "brick": 5120,
+          "iron": 1920,
+          "pop": 8,
+          "buildSeconds": 5760,
+          "hitPoints": 5,
+          "points": 45,
+          "extras": {
+            "beds": 928
+          }
+        },
+        {
+          "level": 8,
+          "wood": 6400,
+          "brick": 9600,
+          "iron": 3840,
+          "pop": 11,
+          "buildSeconds": 11520,
+          "hitPoints": 6,
+          "points": 54,
+          "extras": {
+            "beds": 1198
+          }
+        },
+        {
+          "level": 9,
+          "wood": 12800,
+          "brick": 19200,
+          "iron": 7680,
+          "pop": 14,
+          "buildSeconds": 34560,
+          "hitPoints": 6,
+          "points": 64,
+          "extras": {
+            "beds": 1548
+          }
+        },
+        {
+          "level": 10,
+          "wood": 25600,
+          "brick": 38400,
+          "iron": 15360,
+          "pop": 17,
+          "buildSeconds": 69120,
+          "hitPoints": 7,
+          "points": 77,
+          "extras": {
+            "beds": 2000
+          }
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "name": "Vallum",
+      "basedOn": "Wall",
+      "category": "defence",
+      "maxLevel": 20,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Palisade",
+          "fromLevel": 1,
+          "toLevel": 5
+        },
+        {
+          "stage": 2,
+          "name": "Timber wall",
+          "fromLevel": 6,
+          "toLevel": 10
+        },
+        {
+          "stage": 3,
+          "name": "Stone wall",
+          "fromLevel": 11,
+          "toLevel": 15
+        },
+        {
+          "stage": 4,
+          "name": "Siege wall",
+          "fromLevel": 16,
+          "toLevel": 20
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 40,
+          "brick": 80,
+          "iron": 16,
+          "pop": 5,
+          "buildSeconds": 120,
+          "hitPoints": 3,
+          "points": 8,
+          "extras": {
+            "defenseBonus": 0.05
+          }
+        },
+        {
+          "level": 2,
+          "wood": 48,
+          "brick": 104,
+          "iron": 24,
+          "pop": 1,
+          "buildSeconds": 240,
+          "hitPoints": 3,
+          "points": 10,
+          "extras": {
+            "defenseBonus": 0.1
+          }
+        },
+        {
+          "level": 3,
+          "wood": 64,
+          "brick": 128,
+          "iron": 24,
+          "pop": 1,
+          "buildSeconds": 720,
+          "hitPoints": 4,
+          "points": 12,
+          "extras": {
+            "defenseBonus": 0.15
+          }
+        },
+        {
+          "level": 4,
+          "wood": 80,
+          "brick": 168,
+          "iron": 32,
+          "pop": 1,
+          "buildSeconds": 1440,
+          "hitPoints": 4,
+          "points": 14,
+          "extras": {
+            "defenseBonus": 0.2
+          }
+        },
+        {
+          "level": 5,
+          "wood": 104,
+          "brick": 208,
+          "iron": 40,
+          "pop": 1,
+          "buildSeconds": 2400,
+          "hitPoints": 4,
+          "points": 17,
+          "extras": {
+            "defenseBonus": 0.25
+          }
+        },
+        {
+          "level": 6,
+          "wood": 128,
+          "brick": 272,
+          "iron": 48,
+          "pop": 2,
+          "buildSeconds": 3840,
+          "hitPoints": 5,
+          "points": 20,
+          "extras": {
+            "defenseBonus": 0.3
+          }
+        },
+        {
+          "level": 7,
+          "wood": 160,
+          "brick": 344,
+          "iron": 64,
+          "pop": 2,
+          "buildSeconds": 5760,
+          "hitPoints": 5,
+          "points": 24,
+          "extras": {
+            "defenseBonus": 0.35
+          }
+        },
+        {
+          "level": 8,
+          "wood": 200,
+          "brick": 440,
+          "iron": 80,
+          "pop": 2,
+          "buildSeconds": 8640,
+          "hitPoints": 6,
+          "points": 29,
+          "extras": {
+            "defenseBonus": 0.4
+          }
+        },
+        {
+          "level": 9,
+          "wood": 256,
+          "brick": 560,
+          "iron": 104,
+          "pop": 3,
+          "buildSeconds": 11520,
+          "hitPoints": 6,
+          "points": 34,
+          "extras": {
+            "defenseBonus": 0.45
+          }
+        },
+        {
+          "level": 10,
+          "wood": 320,
+          "brick": 712,
+          "iron": 128,
+          "pop": 3,
+          "buildSeconds": 14400,
+          "hitPoints": 7,
+          "points": 41,
+          "extras": {
+            "defenseBonus": 0.5
+          }
+        },
+        {
+          "level": 11,
+          "wood": 400,
+          "brick": 880,
+          "iron": 160,
+          "pop": 3,
+          "buildSeconds": 17280,
+          "hitPoints": 8,
+          "points": 50,
+          "extras": {
+            "defenseBonus": 0.55
+          }
+        },
+        {
+          "level": 12,
+          "wood": 512,
+          "brick": 1120,
+          "iron": 200,
+          "pop": 4,
+          "buildSeconds": 20160,
+          "hitPoints": 9,
+          "points": 59,
+          "extras": {
+            "defenseBonus": 0.6
+          }
+        },
+        {
+          "level": 13,
+          "wood": 640,
+          "brick": 1440,
+          "iron": 256,
+          "pop": 5,
+          "buildSeconds": 25920,
+          "hitPoints": 9,
+          "points": 71,
+          "extras": {
+            "defenseBonus": 0.65
+          }
+        },
+        {
+          "level": 14,
+          "wood": 800,
+          "brick": 1920,
+          "iron": 320,
+          "pop": 5,
+          "buildSeconds": 36000,
+          "hitPoints": 10,
+          "points": 86,
+          "extras": {
+            "defenseBonus": 0.7
+          }
+        },
+        {
+          "level": 15,
+          "wood": 1040,
+          "brick": 2400,
+          "iron": 408,
+          "pop": 7,
+          "buildSeconds": 40320,
+          "hitPoints": 11,
+          "points": 103,
+          "extras": {
+            "defenseBonus": 0.75
+          }
+        },
+        {
+          "level": 16,
+          "wood": 1280,
+          "brick": 2640,
+          "iron": 512,
+          "pop": 8,
+          "buildSeconds": 53280,
+          "hitPoints": 13,
+          "points": 123,
+          "extras": {
+            "defenseBonus": 0.8
+          }
+        },
+        {
+          "level": 17,
+          "wood": 1600,
+          "brick": 3920,
+          "iron": 648,
+          "pop": 9,
+          "buildSeconds": 63360,
+          "hitPoints": 14,
+          "points": 148,
+          "extras": {
+            "defenseBonus": 0.85
+          }
+        },
+        {
+          "level": 18,
+          "wood": 2000,
+          "brick": 4960,
+          "iron": 800,
+          "pop": 10,
+          "buildSeconds": 74880,
+          "hitPoints": 15,
+          "points": 177,
+          "extras": {
+            "defenseBonus": 0.9
+          }
+        },
+        {
+          "level": 19,
+          "wood": 2560,
+          "brick": 6320,
+          "iron": 1040,
+          "pop": 12,
+          "buildSeconds": 89280,
+          "hitPoints": 17,
+          "points": 213,
+          "extras": {
+            "defenseBonus": 0.95
+          }
+        },
+        {
+          "level": 20,
+          "wood": 3200,
+          "brick": 8080,
+          "iron": 1280,
+          "pop": 15,
+          "buildSeconds": 103680,
+          "hitPoints": 18,
+          "points": 256,
+          "extras": {
+            "defenseBonus": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "forum",
+      "name": "Forum",
+      "basedOn": "Market",
+      "category": "economy",
+      "maxLevel": 25,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Market stalls",
+          "fromLevel": 1,
+          "toLevel": 6
+        },
+        {
+          "stage": 2,
+          "name": "Market square",
+          "fromLevel": 7,
+          "toLevel": 12
+        },
+        {
+          "stage": 3,
+          "name": "Colonnaded forum",
+          "fromLevel": 13,
+          "toLevel": 18
+        },
+        {
+          "stage": 4,
+          "name": "Grand forum",
+          "fromLevel": 19,
+          "toLevel": 25
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 80,
+          "brick": 80,
+          "iron": 80,
+          "pop": 2,
+          "buildSeconds": 240,
+          "hitPoints": 3,
+          "points": 10,
+          "extras": {
+            "merchants": 1
+          }
+        },
+        {
+          "level": 2,
+          "wood": 104,
+          "brick": 104,
+          "iron": 104,
+          "pop": 3,
+          "buildSeconds": 720,
+          "hitPoints": 3,
+          "points": 12,
+          "extras": {
+            "merchants": 2
+          }
+        },
+        {
+          "level": 3,
+          "wood": 128,
+          "brick": 128,
+          "iron": 128,
+          "pop": 4,
+          "buildSeconds": 1200,
+          "hitPoints": 4,
+          "points": 14,
+          "extras": {
+            "merchants": 3
+          }
+        },
+        {
+          "level": 4,
+          "wood": 160,
+          "brick": 168,
+          "iron": 160,
+          "pop": 5,
+          "buildSeconds": 1680,
+          "hitPoints": 4,
+          "points": 17,
+          "extras": {
+            "merchants": 4
+          }
+        },
+        {
+          "level": 5,
+          "wood": 200,
+          "brick": 208,
+          "iron": 200,
+          "pop": 5,
+          "buildSeconds": 2400,
+          "hitPoints": 4,
+          "points": 21,
+          "extras": {
+            "merchants": 5
+          }
+        },
+        {
+          "level": 6,
+          "wood": 256,
+          "brick": 272,
+          "iron": 256,
+          "pop": 7,
+          "buildSeconds": 3360,
+          "hitPoints": 5,
+          "points": 25,
+          "extras": {
+            "merchants": 6
+          }
+        },
+        {
+          "level": 7,
+          "wood": 320,
+          "brick": 344,
+          "iron": 320,
+          "pop": 7,
+          "buildSeconds": 4320,
+          "hitPoints": 5,
+          "points": 30,
+          "extras": {
+            "merchants": 7
+          }
+        },
+        {
+          "level": 8,
+          "wood": 400,
+          "brick": 440,
+          "iron": 400,
+          "pop": 9,
+          "buildSeconds": 5280,
+          "hitPoints": 6,
+          "points": 36,
+          "extras": {
+            "merchants": 8
+          }
+        },
+        {
+          "level": 9,
+          "wood": 512,
+          "brick": 560,
+          "iron": 512,
+          "pop": 10,
+          "buildSeconds": 6240,
+          "hitPoints": 6,
+          "points": 43,
+          "extras": {
+            "merchants": 9
+          }
+        },
+        {
+          "level": 10,
+          "wood": 640,
+          "brick": 712,
+          "iron": 640,
+          "pop": 12,
+          "buildSeconds": 7200,
+          "hitPoints": 7,
+          "points": 52,
+          "extras": {
+            "merchants": 10
+          }
+        },
+        {
+          "level": 11,
+          "wood": 800,
+          "brick": 880,
+          "iron": 800,
+          "pop": 14,
+          "buildSeconds": 8640,
+          "hitPoints": 8,
+          "points": 62,
+          "extras": {
+            "merchants": 11
+          }
+        },
+        {
+          "level": 12,
+          "wood": 1040,
+          "brick": 1120,
+          "iron": 1040,
+          "pop": 16,
+          "buildSeconds": 10080,
+          "hitPoints": 9,
+          "points": 74,
+          "extras": {
+            "merchants": 14
+          }
+        },
+        {
+          "level": 13,
+          "wood": 1280,
+          "brick": 1440,
+          "iron": 1280,
+          "pop": 20,
+          "buildSeconds": 11520,
+          "hitPoints": 9,
+          "points": 89,
+          "extras": {
+            "merchants": 19
+          }
+        },
+        {
+          "level": 14,
+          "wood": 1600,
+          "brick": 1920,
+          "iron": 1600,
+          "pop": 22,
+          "buildSeconds": 12960,
+          "hitPoints": 10,
+          "points": 107,
+          "extras": {
+            "merchants": 26
+          }
+        },
+        {
+          "level": 15,
+          "wood": 2000,
+          "brick": 2400,
+          "iron": 2000,
+          "pop": 26,
+          "buildSeconds": 14400,
+          "hitPoints": 11,
+          "points": 128,
+          "extras": {
+            "merchants": 35
+          }
+        },
+        {
+          "level": 16,
+          "wood": 2560,
+          "brick": 3040,
+          "iron": 2560,
+          "pop": 31,
+          "buildSeconds": 16800,
+          "hitPoints": 13,
+          "points": 154,
+          "extras": {
+            "merchants": 46
+          }
+        },
+        {
+          "level": 17,
+          "wood": 3200,
+          "brick": 3920,
+          "iron": 3200,
+          "pop": 36,
+          "buildSeconds": 19200,
+          "hitPoints": 14,
+          "points": 185,
+          "extras": {
+            "merchants": 59
+          }
+        },
+        {
+          "level": 18,
+          "wood": 4080,
+          "brick": 4960,
+          "iron": 4080,
+          "pop": 42,
+          "buildSeconds": 23040,
+          "hitPoints": 15,
+          "points": 222,
+          "extras": {
+            "merchants": 74
+          }
+        },
+        {
+          "level": 19,
+          "wood": 5120,
+          "brick": 6320,
+          "iron": 5120,
+          "pop": 49,
+          "buildSeconds": 27360,
+          "hitPoints": 17,
+          "points": 266,
+          "extras": {
+            "merchants": 91
+          }
+        },
+        {
+          "level": 20,
+          "wood": 6480,
+          "brick": 8080,
+          "iron": 6480,
+          "pop": 57,
+          "buildSeconds": 31680,
+          "hitPoints": 18,
+          "points": 319,
+          "extras": {
+            "merchants": 110
+          }
+        },
+        {
+          "level": 21,
+          "wood": 8160,
+          "brick": 10320,
+          "iron": 8160,
+          "pop": 67,
+          "buildSeconds": 36000,
+          "hitPoints": 20,
+          "points": 383,
+          "extras": {
+            "merchants": 131
+          }
+        },
+        {
+          "level": 22,
+          "wood": 10240,
+          "brick": 13120,
+          "iron": 10240,
+          "pop": 79,
+          "buildSeconds": 43200,
+          "hitPoints": 22,
+          "points": 460,
+          "extras": {
+            "merchants": 154
+          }
+        },
+        {
+          "level": 23,
+          "wood": 12880,
+          "brick": 16800,
+          "iron": 12880,
+          "pop": 92,
+          "buildSeconds": 53280,
+          "hitPoints": 24,
+          "points": 552,
+          "extras": {
+            "merchants": 179
+          }
+        },
+        {
+          "level": 24,
+          "wood": 16240,
+          "brick": 21360,
+          "iron": 16240,
+          "pop": 107,
+          "buildSeconds": 64800,
+          "hitPoints": 27,
+          "points": 662,
+          "extras": {
+            "merchants": 206
+          }
+        },
+        {
+          "level": 25,
+          "wood": 20480,
+          "brick": 27280,
+          "iron": 20480,
+          "pop": 126,
+          "buildSeconds": 80640,
+          "hitPoints": 30,
+          "points": 795,
+          "extras": {
+            "merchants": 235
+          }
+        }
+      ]
+    },
+    {
+      "id": "speculatorium",
+      "name": "Speculatorium",
+      "basedOn": "Tavern",
+      "category": "military",
+      "maxLevel": 15,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Roadside taberna",
+          "fromLevel": 1,
+          "toLevel": 3
+        },
+        {
+          "stage": 2,
+          "name": "Taberna",
+          "fromLevel": 4,
+          "toLevel": 7
+        },
+        {
+          "stage": 3,
+          "name": "Inn of whispers",
+          "fromLevel": 8,
+          "toLevel": 11
+        },
+        {
+          "stage": 4,
+          "name": "Spymaster's house",
+          "fromLevel": 12,
+          "toLevel": 15
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 120,
+          "brick": 80,
+          "iron": 88,
+          "pop": 2,
+          "buildSeconds": 240,
+          "hitPoints": 3,
+          "points": 15,
+          "extras": {
+            "spies": 1
+          }
+        },
+        {
+          "level": 2,
+          "wood": 160,
+          "brick": 104,
+          "iron": 112,
+          "pop": 3,
+          "buildSeconds": 480,
+          "hitPoints": 3,
+          "points": 18,
+          "extras": {
+            "spies": 1
+          }
+        },
+        {
+          "level": 3,
+          "wood": 200,
+          "brick": 136,
+          "iron": 144,
+          "pop": 3,
+          "buildSeconds": 960,
+          "hitPoints": 4,
+          "points": 22,
+          "extras": {
+            "spies": 2
+          }
+        },
+        {
+          "level": 4,
+          "wood": 264,
+          "brick": 184,
+          "iron": 184,
+          "pop": 4,
+          "buildSeconds": 1920,
+          "hitPoints": 4,
+          "points": 26,
+          "extras": {
+            "spies": 2
+          }
+        },
+        {
+          "level": 5,
+          "wood": 344,
+          "brick": 240,
+          "iron": 240,
+          "pop": 6,
+          "buildSeconds": 2880,
+          "hitPoints": 4,
+          "points": 31,
+          "extras": {
+            "spies": 2
+          }
+        },
+        {
+          "level": 6,
+          "wood": 448,
+          "brick": 320,
+          "iron": 304,
+          "pop": 7,
+          "buildSeconds": 4800,
+          "hitPoints": 5,
+          "points": 37,
+          "extras": {
+            "spies": 3
+          }
+        },
+        {
+          "level": 7,
+          "wood": 576,
+          "brick": 424,
+          "iron": 384,
+          "pop": 9,
+          "buildSeconds": 6720,
+          "hitPoints": 5,
+          "points": 45,
+          "extras": {
+            "spies": 3
+          }
+        },
+        {
+          "level": 8,
+          "wood": 752,
+          "brick": 560,
+          "iron": 496,
+          "pop": 11,
+          "buildSeconds": 10080,
+          "hitPoints": 6,
+          "points": 54,
+          "extras": {
+            "spies": 3
+          }
+        },
+        {
+          "level": 9,
+          "wood": 960,
+          "brick": 720,
+          "iron": 632,
+          "pop": 15,
+          "buildSeconds": 14400,
+          "hitPoints": 6,
+          "points": 64,
+          "extras": {
+            "spies": 4
+          }
+        },
+        {
+          "level": 10,
+          "wood": 1280,
+          "brick": 960,
+          "iron": 800,
+          "pop": 18,
+          "buildSeconds": 20160,
+          "hitPoints": 7,
+          "points": 77,
+          "extras": {
+            "spies": 4
+          }
+        },
+        {
+          "level": 11,
+          "wood": 1680,
+          "brick": 1280,
+          "iron": 1040,
+          "pop": 23,
+          "buildSeconds": 25920,
+          "hitPoints": 8,
+          "points": 93,
+          "extras": {
+            "spies": 4
+          }
+        },
+        {
+          "level": 12,
+          "wood": 2160,
+          "brick": 1680,
+          "iron": 1360,
+          "pop": 30,
+          "buildSeconds": 31680,
+          "hitPoints": 9,
+          "points": 111,
+          "extras": {
+            "spies": 5
+          }
+        },
+        {
+          "level": 13,
+          "wood": 2800,
+          "brick": 2240,
+          "iron": 1680,
+          "pop": 37,
+          "buildSeconds": 40320,
+          "hitPoints": 9,
+          "points": 134,
+          "extras": {
+            "spies": 5
+          }
+        },
+        {
+          "level": 14,
+          "wood": 3600,
+          "brick": 2960,
+          "iron": 2160,
+          "pop": 48,
+          "buildSeconds": 51840,
+          "hitPoints": 10,
+          "points": 160,
+          "extras": {
+            "spies": 5
+          }
+        },
+        {
+          "level": 15,
+          "wood": 4720,
+          "brick": 3920,
+          "iron": 2800,
+          "pop": 60,
+          "buildSeconds": 69120,
+          "hitPoints": 11,
+          "points": 193,
+          "extras": {
+            "spies": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "curia",
+      "name": "Curia",
+      "basedOn": "Academy",
+      "category": "civic",
+      "maxLevel": 1,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Curia",
+          "fromLevel": 1,
+          "toLevel": 1
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 48000,
+          "brick": 60000,
+          "iron": 48000,
+          "pop": 80,
+          "buildSeconds": 28800,
+          "hitPoints": 500,
+          "points": 512,
+          "extras": {}
+        }
+      ]
+    },
+    {
+      "id": "timberworks",
+      "name": "Timberworks",
+      "basedOn": "Timber Camp",
+      "category": "economy",
+      "maxLevel": 30,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Woodcutters' clearing",
+          "fromLevel": 1,
+          "toLevel": 7
+        },
+        {
+          "stage": 2,
+          "name": "Logging camp",
+          "fromLevel": 8,
+          "toLevel": 15
+        },
+        {
+          "stage": 3,
+          "name": "Sawmill",
+          "fromLevel": 16,
+          "toLevel": 22
+        },
+        {
+          "stage": 4,
+          "name": "Great timberyard",
+          "fromLevel": 23,
+          "toLevel": 30
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 32,
+          "brick": 40,
+          "iron": 24,
+          "pop": 1,
+          "buildSeconds": 24,
+          "hitPoints": 3,
+          "points": 6,
+          "extras": {
+            "productionPerHour": 360
+          }
+        },
+        {
+          "level": 2,
+          "wood": 40,
+          "brick": 48,
+          "iron": 32,
+          "pop": 1,
+          "buildSeconds": 48,
+          "hitPoints": 3,
+          "points": 7,
+          "extras": {
+            "productionPerHour": 396
+          }
+        },
+        {
+          "level": 3,
+          "wood": 48,
+          "brick": 64,
+          "iron": 40,
+          "pop": 1,
+          "buildSeconds": 72,
+          "hitPoints": 4,
+          "points": 9,
+          "extras": {
+            "productionPerHour": 438
+          }
+        },
+        {
+          "level": 4,
+          "wood": 64,
+          "brick": 80,
+          "iron": 48,
+          "pop": 1,
+          "buildSeconds": 96,
+          "hitPoints": 4,
+          "points": 10,
+          "extras": {
+            "productionPerHour": 486
+          }
+        },
+        {
+          "level": 5,
+          "wood": 80,
+          "brick": 96,
+          "iron": 56,
+          "pop": 1,
+          "buildSeconds": 120,
+          "hitPoints": 4,
+          "points": 12,
+          "extras": {
+            "productionPerHour": 540
+          }
+        },
+        {
+          "level": 6,
+          "wood": 80,
+          "brick": 160,
+          "iron": 80,
+          "pop": 1,
+          "buildSeconds": 168,
+          "hitPoints": 5,
+          "points": 15,
+          "extras": {
+            "productionPerHour": 600
+          }
+        },
+        {
+          "level": 7,
+          "wood": 160,
+          "brick": 160,
+          "iron": 80,
+          "pop": 2,
+          "buildSeconds": 240,
+          "hitPoints": 5,
+          "points": 18,
+          "extras": {
+            "productionPerHour": 666
+          }
+        },
+        {
+          "level": 8,
+          "wood": 160,
+          "brick": 160,
+          "iron": 80,
+          "pop": 2,
+          "buildSeconds": 480,
+          "hitPoints": 6,
+          "points": 21,
+          "extras": {
+            "productionPerHour": 744
+          }
+        },
+        {
+          "level": 9,
+          "wood": 160,
+          "brick": 240,
+          "iron": 160,
+          "pop": 3,
+          "buildSeconds": 960,
+          "hitPoints": 6,
+          "points": 26,
+          "extras": {
+            "productionPerHour": 828
+          }
+        },
+        {
+          "level": 10,
+          "wood": 240,
+          "brick": 320,
+          "iron": 160,
+          "pop": 2,
+          "buildSeconds": 1440,
+          "hitPoints": 7,
+          "points": 31,
+          "extras": {
+            "productionPerHour": 924
+          }
+        },
+        {
+          "level": 11,
+          "wood": 320,
+          "brick": 400,
+          "iron": 240,
+          "pop": 3,
+          "buildSeconds": 1920,
+          "hitPoints": 8,
+          "points": 37,
+          "extras": {
+            "productionPerHour": 1029
+          }
+        },
+        {
+          "level": 12,
+          "wood": 400,
+          "brick": 480,
+          "iron": 240,
+          "pop": 3,
+          "buildSeconds": 2400,
+          "hitPoints": 9,
+          "points": 45,
+          "extras": {
+            "productionPerHour": 1149
+          }
+        },
+        {
+          "level": 13,
+          "wood": 480,
+          "brick": 560,
+          "iron": 320,
+          "pop": 4,
+          "buildSeconds": 2880,
+          "hitPoints": 9,
+          "points": 53,
+          "extras": {
+            "productionPerHour": 1287
+          }
+        },
+        {
+          "level": 14,
+          "wood": 560,
+          "brick": 720,
+          "iron": 400,
+          "pop": 5,
+          "buildSeconds": 3600,
+          "hitPoints": 10,
+          "points": 64,
+          "extras": {
+            "productionPerHour": 1440
+          }
+        },
+        {
+          "level": 15,
+          "wood": 720,
+          "brick": 800,
+          "iron": 560,
+          "pop": 5,
+          "buildSeconds": 4320,
+          "hitPoints": 11,
+          "points": 77,
+          "extras": {
+            "productionPerHour": 1608
+          }
+        },
+        {
+          "level": 16,
+          "wood": 800,
+          "brick": 800,
+          "iron": 640,
+          "pop": 5,
+          "buildSeconds": 5040,
+          "hitPoints": 13,
+          "points": 92,
+          "extras": {
+            "productionPerHour": 1800
+          }
+        },
+        {
+          "level": 17,
+          "wood": 800,
+          "brick": 1600,
+          "iron": 800,
+          "pop": 7,
+          "buildSeconds": 5760,
+          "hitPoints": 14,
+          "points": 111,
+          "extras": {
+            "productionPerHour": 2019
+          }
+        },
+        {
+          "level": 18,
+          "wood": 1600,
+          "brick": 1600,
+          "iron": 800,
+          "pop": 8,
+          "buildSeconds": 7200,
+          "hitPoints": 15,
+          "points": 133,
+          "extras": {
+            "productionPerHour": 2268
+          }
+        },
+        {
+          "level": 19,
+          "wood": 1600,
+          "brick": 2400,
+          "iron": 1600,
+          "pop": 9,
+          "buildSeconds": 8640,
+          "hitPoints": 17,
+          "points": 160,
+          "extras": {
+            "productionPerHour": 2538
+          }
+        },
+        {
+          "level": 20,
+          "wood": 2400,
+          "brick": 2400,
+          "iron": 1600,
+          "pop": 10,
+          "buildSeconds": 11520,
+          "hitPoints": 18,
+          "points": 192,
+          "extras": {
+            "productionPerHour": 2844
+          }
+        },
+        {
+          "level": 21,
+          "wood": 2400,
+          "brick": 3200,
+          "iron": 1600,
+          "pop": 12,
+          "buildSeconds": 14400,
+          "hitPoints": 20,
+          "points": 230,
+          "extras": {
+            "productionPerHour": 3192
+          }
+        },
+        {
+          "level": 22,
+          "wood": 3200,
+          "brick": 4000,
+          "iron": 2400,
+          "pop": 14,
+          "buildSeconds": 17280,
+          "hitPoints": 22,
+          "points": 276,
+          "extras": {
+            "productionPerHour": 3582
+          }
+        },
+        {
+          "level": 23,
+          "wood": 4000,
+          "brick": 4800,
+          "iron": 3200,
+          "pop": 16,
+          "buildSeconds": 20160,
+          "hitPoints": 24,
+          "points": 331,
+          "extras": {
+            "productionPerHour": 4020
+          }
+        },
+        {
+          "level": 24,
+          "wood": 4800,
+          "brick": 6400,
+          "iron": 4000,
+          "pop": 19,
+          "buildSeconds": 23040,
+          "hitPoints": 27,
+          "points": 397,
+          "extras": {
+            "productionPerHour": 4512
+          }
+        },
+        {
+          "level": 25,
+          "wood": 6400,
+          "brick": 8000,
+          "iron": 4800,
+          "pop": 21,
+          "buildSeconds": 25920,
+          "hitPoints": 30,
+          "points": 477,
+          "extras": {
+            "productionPerHour": 5070
+          }
+        },
+        {
+          "level": 26,
+          "wood": 8000,
+          "brick": 9600,
+          "iron": 5600,
+          "pop": 24,
+          "buildSeconds": 28800,
+          "hitPoints": 33,
+          "points": 572,
+          "extras": {
+            "productionPerHour": 5691
+          }
+        },
+        {
+          "level": 27,
+          "wood": 9600,
+          "brick": 12800,
+          "iron": 7200,
+          "pop": 29,
+          "buildSeconds": 34560,
+          "hitPoints": 36,
+          "points": 687,
+          "extras": {
+            "productionPerHour": 6390
+          }
+        },
+        {
+          "level": 28,
+          "wood": 12800,
+          "brick": 15200,
+          "iron": 9600,
+          "pop": 33,
+          "buildSeconds": 40320,
+          "hitPoints": 39,
+          "points": 824,
+          "extras": {
+            "productionPerHour": 7176
+          }
+        },
+        {
+          "level": 29,
+          "wood": 15200,
+          "brick": 19200,
+          "iron": 12000,
+          "pop": 38,
+          "buildSeconds": 46080,
+          "hitPoints": 43,
+          "points": 989,
+          "extras": {
+            "productionPerHour": 8064
+          }
+        },
+        {
+          "level": 30,
+          "wood": 19200,
+          "brick": 24000,
+          "iron": 14400,
+          "pop": 43,
+          "buildSeconds": 51840,
+          "hitPoints": 48,
+          "points": 1187,
+          "extras": {
+            "productionPerHour": 9060
+          }
+        }
+      ]
+    },
+    {
+      "id": "brickworks",
+      "name": "Brickworks",
+      "basedOn": "Clay Pit",
+      "category": "economy",
+      "maxLevel": 30,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Clay pit",
+          "fromLevel": 1,
+          "toLevel": 7
+        },
+        {
+          "stage": 2,
+          "name": "Brick kilns",
+          "fromLevel": 8,
+          "toLevel": 15
+        },
+        {
+          "stage": 3,
+          "name": "Brickyard",
+          "fromLevel": 16,
+          "toLevel": 22
+        },
+        {
+          "stage": 4,
+          "name": "Great brickworks",
+          "fromLevel": 23,
+          "toLevel": 30
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 40,
+          "brick": 32,
+          "iron": 24,
+          "pop": 1,
+          "buildSeconds": 24,
+          "hitPoints": 3,
+          "points": 6,
+          "extras": {
+            "productionPerHour": 360
+          }
+        },
+        {
+          "level": 2,
+          "wood": 48,
+          "brick": 40,
+          "iron": 32,
+          "pop": 1,
+          "buildSeconds": 48,
+          "hitPoints": 3,
+          "points": 7,
+          "extras": {
+            "productionPerHour": 396
+          }
+        },
+        {
+          "level": 3,
+          "wood": 64,
+          "brick": 48,
+          "iron": 40,
+          "pop": 2,
+          "buildSeconds": 72,
+          "hitPoints": 4,
+          "points": 9,
+          "extras": {
+            "productionPerHour": 438
+          }
+        },
+        {
+          "level": 4,
+          "wood": 80,
+          "brick": 64,
+          "iron": 48,
+          "pop": 2,
+          "buildSeconds": 96,
+          "hitPoints": 4,
+          "points": 10,
+          "extras": {
+            "productionPerHour": 486
+          }
+        },
+        {
+          "level": 5,
+          "wood": 80,
+          "brick": 80,
+          "iron": 56,
+          "pop": 2,
+          "buildSeconds": 120,
+          "hitPoints": 4,
+          "points": 12,
+          "extras": {
+            "productionPerHour": 540
+          }
+        },
+        {
+          "level": 6,
+          "wood": 160,
+          "brick": 80,
+          "iron": 72,
+          "pop": 2,
+          "buildSeconds": 168,
+          "hitPoints": 5,
+          "points": 15,
+          "extras": {
+            "productionPerHour": 600
+          }
+        },
+        {
+          "level": 7,
+          "wood": 160,
+          "brick": 160,
+          "iron": 80,
+          "pop": 3,
+          "buildSeconds": 240,
+          "hitPoints": 5,
+          "points": 18,
+          "extras": {
+            "productionPerHour": 666
+          }
+        },
+        {
+          "level": 8,
+          "wood": 160,
+          "brick": 160,
+          "iron": 80,
+          "pop": 3,
+          "buildSeconds": 480,
+          "hitPoints": 6,
+          "points": 21,
+          "extras": {
+            "productionPerHour": 744
+          }
+        },
+        {
+          "level": 9,
+          "wood": 240,
+          "brick": 160,
+          "iron": 160,
+          "pop": 4,
+          "buildSeconds": 960,
+          "hitPoints": 6,
+          "points": 26,
+          "extras": {
+            "productionPerHour": 828
+          }
+        },
+        {
+          "level": 10,
+          "wood": 320,
+          "brick": 240,
+          "iron": 160,
+          "pop": 4,
+          "buildSeconds": 1440,
+          "hitPoints": 7,
+          "points": 31,
+          "extras": {
+            "productionPerHour": 924
+          }
+        },
+        {
+          "level": 11,
+          "wood": 400,
+          "brick": 320,
+          "iron": 240,
+          "pop": 4,
+          "buildSeconds": 1920,
+          "hitPoints": 8,
+          "points": 37,
+          "extras": {
+            "productionPerHour": 1029
+          }
+        },
+        {
+          "level": 12,
+          "wood": 480,
+          "brick": 400,
+          "iron": 240,
+          "pop": 5,
+          "buildSeconds": 2400,
+          "hitPoints": 9,
+          "points": 45,
+          "extras": {
+            "productionPerHour": 1149
+          }
+        },
+        {
+          "level": 13,
+          "wood": 560,
+          "brick": 480,
+          "iron": 320,
+          "pop": 6,
+          "buildSeconds": 2880,
+          "hitPoints": 9,
+          "points": 53,
+          "extras": {
+            "productionPerHour": 1287
+          }
+        },
+        {
+          "level": 14,
+          "wood": 720,
+          "brick": 560,
+          "iron": 400,
+          "pop": 7,
+          "buildSeconds": 3600,
+          "hitPoints": 10,
+          "points": 64,
+          "extras": {
+            "productionPerHour": 1440
+          }
+        },
+        {
+          "level": 15,
+          "wood": 800,
+          "brick": 720,
+          "iron": 560,
+          "pop": 8,
+          "buildSeconds": 4320,
+          "hitPoints": 11,
+          "points": 77,
+          "extras": {
+            "productionPerHour": 1608
+          }
+        },
+        {
+          "level": 16,
+          "wood": 800,
+          "brick": 800,
+          "iron": 640,
+          "pop": 8,
+          "buildSeconds": 5040,
+          "hitPoints": 13,
+          "points": 92,
+          "extras": {
+            "productionPerHour": 1800
+          }
+        },
+        {
+          "level": 17,
+          "wood": 1600,
+          "brick": 800,
+          "iron": 800,
+          "pop": 10,
+          "buildSeconds": 5760,
+          "hitPoints": 14,
+          "points": 111,
+          "extras": {
+            "productionPerHour": 2019
+          }
+        },
+        {
+          "level": 18,
+          "wood": 1600,
+          "brick": 1600,
+          "iron": 800,
+          "pop": 12,
+          "buildSeconds": 7200,
+          "hitPoints": 15,
+          "points": 133,
+          "extras": {
+            "productionPerHour": 2268
+          }
+        },
+        {
+          "level": 19,
+          "wood": 2400,
+          "brick": 1600,
+          "iron": 1600,
+          "pop": 13,
+          "buildSeconds": 8640,
+          "hitPoints": 17,
+          "points": 160,
+          "extras": {
+            "productionPerHour": 2538
+          }
+        },
+        {
+          "level": 20,
+          "wood": 2400,
+          "brick": 2400,
+          "iron": 1600,
+          "pop": 15,
+          "buildSeconds": 11520,
+          "hitPoints": 18,
+          "points": 192,
+          "extras": {
+            "productionPerHour": 2844
+          }
+        },
+        {
+          "level": 21,
+          "wood": 3200,
+          "brick": 2400,
+          "iron": 1600,
+          "pop": 16,
+          "buildSeconds": 14400,
+          "hitPoints": 20,
+          "points": 230,
+          "extras": {
+            "productionPerHour": 3192
+          }
+        },
+        {
+          "level": 22,
+          "wood": 4000,
+          "brick": 3200,
+          "iron": 2400,
+          "pop": 20,
+          "buildSeconds": 17280,
+          "hitPoints": 22,
+          "points": 276,
+          "extras": {
+            "productionPerHour": 3582
+          }
+        },
+        {
+          "level": 23,
+          "wood": 4800,
+          "brick": 4000,
+          "iron": 3200,
+          "pop": 22,
+          "buildSeconds": 20160,
+          "hitPoints": 24,
+          "points": 331,
+          "extras": {
+            "productionPerHour": 4020
+          }
+        },
+        {
+          "level": 24,
+          "wood": 6400,
+          "brick": 4800,
+          "iron": 4000,
+          "pop": 25,
+          "buildSeconds": 23040,
+          "hitPoints": 27,
+          "points": 397,
+          "extras": {
+            "productionPerHour": 4512
+          }
+        },
+        {
+          "level": 25,
+          "wood": 8000,
+          "brick": 6400,
+          "iron": 4800,
+          "pop": 28,
+          "buildSeconds": 25920,
+          "hitPoints": 30,
+          "points": 477,
+          "extras": {
+            "productionPerHour": 5070
+          }
+        },
+        {
+          "level": 26,
+          "wood": 9600,
+          "brick": 8000,
+          "iron": 5600,
+          "pop": 33,
+          "buildSeconds": 28800,
+          "hitPoints": 33,
+          "points": 572,
+          "extras": {
+            "productionPerHour": 5691
+          }
+        },
+        {
+          "level": 27,
+          "wood": 12800,
+          "brick": 9600,
+          "iron": 7200,
+          "pop": 37,
+          "buildSeconds": 34560,
+          "hitPoints": 36,
+          "points": 687,
+          "extras": {
+            "productionPerHour": 6390
+          }
+        },
+        {
+          "level": 28,
+          "wood": 15200,
+          "brick": 12800,
+          "iron": 9600,
+          "pop": 42,
+          "buildSeconds": 40320,
+          "hitPoints": 39,
+          "points": 824,
+          "extras": {
+            "productionPerHour": 7176
+          }
+        },
+        {
+          "level": 29,
+          "wood": 19200,
+          "brick": 15200,
+          "iron": 12000,
+          "pop": 48,
+          "buildSeconds": 46080,
+          "hitPoints": 43,
+          "points": 989,
+          "extras": {
+            "productionPerHour": 8064
+          }
+        },
+        {
+          "level": 30,
+          "wood": 24000,
+          "brick": 19200,
+          "iron": 14400,
+          "pop": 55,
+          "buildSeconds": 51840,
+          "hitPoints": 48,
+          "points": 1187,
+          "extras": {
+            "productionPerHour": 9060
+          }
+        }
+      ]
+    },
+    {
+      "id": "mineworks",
+      "name": "Mineworks",
+      "basedOn": "Iron Mine",
+      "category": "economy",
+      "maxLevel": 30,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Mine shaft",
+          "fromLevel": 1,
+          "toLevel": 7
+        },
+        {
+          "stage": 2,
+          "name": "Timbered mine",
+          "fromLevel": 8,
+          "toLevel": 15
+        },
+        {
+          "stage": 3,
+          "name": "Ore works",
+          "fromLevel": 16,
+          "toLevel": 22
+        },
+        {
+          "stage": 4,
+          "name": "Great mines",
+          "fromLevel": 23,
+          "toLevel": 30
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 48,
+          "brick": 40,
+          "iron": 48,
+          "pop": 1,
+          "buildSeconds": 24,
+          "hitPoints": 3,
+          "points": 6,
+          "extras": {
+            "productionPerHour": 360
+          }
+        },
+        {
+          "level": 2,
+          "wood": 56,
+          "brick": 48,
+          "iron": 56,
+          "pop": 2,
+          "buildSeconds": 48,
+          "hitPoints": 3,
+          "points": 7,
+          "extras": {
+            "productionPerHour": 396
+          }
+        },
+        {
+          "level": 3,
+          "wood": 72,
+          "brick": 64,
+          "iron": 72,
+          "pop": 2,
+          "buildSeconds": 72,
+          "hitPoints": 4,
+          "points": 9,
+          "extras": {
+            "productionPerHour": 438
+          }
+        },
+        {
+          "level": 4,
+          "wood": 80,
+          "brick": 80,
+          "iron": 80,
+          "pop": 2,
+          "buildSeconds": 96,
+          "hitPoints": 4,
+          "points": 10,
+          "extras": {
+            "productionPerHour": 486
+          }
+        },
+        {
+          "level": 5,
+          "wood": 80,
+          "brick": 80,
+          "iron": 80,
+          "pop": 3,
+          "buildSeconds": 120,
+          "hitPoints": 4,
+          "points": 12,
+          "extras": {
+            "productionPerHour": 540
+          }
+        },
+        {
+          "level": 6,
+          "wood": 160,
+          "brick": 160,
+          "iron": 160,
+          "pop": 3,
+          "buildSeconds": 168,
+          "hitPoints": 5,
+          "points": 15,
+          "extras": {
+            "productionPerHour": 600
+          }
+        },
+        {
+          "level": 7,
+          "wood": 160,
+          "brick": 160,
+          "iron": 160,
+          "pop": 4,
+          "buildSeconds": 240,
+          "hitPoints": 5,
+          "points": 18,
+          "extras": {
+            "productionPerHour": 666
+          }
+        },
+        {
+          "level": 8,
+          "wood": 240,
+          "brick": 160,
+          "iron": 240,
+          "pop": 4,
+          "buildSeconds": 480,
+          "hitPoints": 6,
+          "points": 21,
+          "extras": {
+            "productionPerHour": 744
+          }
+        },
+        {
+          "level": 9,
+          "wood": 320,
+          "brick": 240,
+          "iron": 320,
+          "pop": 5,
+          "buildSeconds": 960,
+          "hitPoints": 6,
+          "points": 26,
+          "extras": {
+            "productionPerHour": 828
+          }
+        },
+        {
+          "level": 10,
+          "wood": 320,
+          "brick": 320,
+          "iron": 320,
+          "pop": 6,
+          "buildSeconds": 1440,
+          "hitPoints": 7,
+          "points": 31,
+          "extras": {
+            "productionPerHour": 924
+          }
+        },
+        {
+          "level": 11,
+          "wood": 400,
+          "brick": 400,
+          "iron": 400,
+          "pop": 7,
+          "buildSeconds": 1920,
+          "hitPoints": 8,
+          "points": 37,
+          "extras": {
+            "productionPerHour": 1029
+          }
+        },
+        {
+          "level": 12,
+          "wood": 560,
+          "brick": 480,
+          "iron": 560,
+          "pop": 8,
+          "buildSeconds": 2400,
+          "hitPoints": 9,
+          "points": 45,
+          "extras": {
+            "productionPerHour": 1149
+          }
+        },
+        {
+          "level": 13,
+          "wood": 640,
+          "brick": 560,
+          "iron": 640,
+          "pop": 10,
+          "buildSeconds": 2880,
+          "hitPoints": 9,
+          "points": 53,
+          "extras": {
+            "productionPerHour": 1287
+          }
+        },
+        {
+          "level": 14,
+          "wood": 800,
+          "brick": 720,
+          "iron": 800,
+          "pop": 11,
+          "buildSeconds": 3600,
+          "hitPoints": 10,
+          "points": 64,
+          "extras": {
+            "productionPerHour": 1440
+          }
+        },
+        {
+          "level": 15,
+          "wood": 800,
+          "brick": 800,
+          "iron": 800,
+          "pop": 13,
+          "buildSeconds": 4320,
+          "hitPoints": 11,
+          "points": 77,
+          "extras": {
+            "productionPerHour": 1608
+          }
+        },
+        {
+          "level": 16,
+          "wood": 1600,
+          "brick": 800,
+          "iron": 1600,
+          "pop": 15,
+          "buildSeconds": 5040,
+          "hitPoints": 13,
+          "points": 92,
+          "extras": {
+            "productionPerHour": 1800
+          }
+        },
+        {
+          "level": 17,
+          "wood": 1600,
+          "brick": 1600,
+          "iron": 1600,
+          "pop": 18,
+          "buildSeconds": 5760,
+          "hitPoints": 14,
+          "points": 111,
+          "extras": {
+            "productionPerHour": 2019
+          }
+        },
+        {
+          "level": 18,
+          "wood": 2400,
+          "brick": 1600,
+          "iron": 2400,
+          "pop": 21,
+          "buildSeconds": 7200,
+          "hitPoints": 15,
+          "points": 133,
+          "extras": {
+            "productionPerHour": 2268
+          }
+        },
+        {
+          "level": 19,
+          "wood": 2400,
+          "brick": 2400,
+          "iron": 2400,
+          "pop": 25,
+          "buildSeconds": 8640,
+          "hitPoints": 17,
+          "points": 160,
+          "extras": {
+            "productionPerHour": 2538
+          }
+        },
+        {
+          "level": 20,
+          "wood": 3200,
+          "brick": 2400,
+          "iron": 3200,
+          "pop": 28,
+          "buildSeconds": 11520,
+          "hitPoints": 18,
+          "points": 192,
+          "extras": {
+            "productionPerHour": 2844
+          }
+        },
+        {
+          "level": 21,
+          "wood": 4000,
+          "brick": 3200,
+          "iron": 4000,
+          "pop": 34,
+          "buildSeconds": 14400,
+          "hitPoints": 20,
+          "points": 230,
+          "extras": {
+            "productionPerHour": 3192
+          }
+        },
+        {
+          "level": 22,
+          "wood": 4800,
+          "brick": 4000,
+          "iron": 4800,
+          "pop": 39,
+          "buildSeconds": 17280,
+          "hitPoints": 22,
+          "points": 276,
+          "extras": {
+            "productionPerHour": 3582
+          }
+        },
+        {
+          "level": 23,
+          "wood": 6400,
+          "brick": 4800,
+          "iron": 6400,
+          "pop": 46,
+          "buildSeconds": 20160,
+          "hitPoints": 24,
+          "points": 331,
+          "extras": {
+            "productionPerHour": 4020
+          }
+        },
+        {
+          "level": 24,
+          "wood": 8000,
+          "brick": 6400,
+          "iron": 8000,
+          "pop": 54,
+          "buildSeconds": 23040,
+          "hitPoints": 27,
+          "points": 397,
+          "extras": {
+            "productionPerHour": 4512
+          }
+        },
+        {
+          "level": 25,
+          "wood": 9600,
+          "brick": 8000,
+          "iron": 9600,
+          "pop": 63,
+          "buildSeconds": 25920,
+          "hitPoints": 30,
+          "points": 477,
+          "extras": {
+            "productionPerHour": 5070
+          }
+        },
+        {
+          "level": 26,
+          "wood": 12000,
+          "brick": 9600,
+          "iron": 12000,
+          "pop": 74,
+          "buildSeconds": 28800,
+          "hitPoints": 33,
+          "points": 572,
+          "extras": {
+            "productionPerHour": 5691
+          }
+        },
+        {
+          "level": 27,
+          "wood": 15200,
+          "brick": 12800,
+          "iron": 15200,
+          "pop": 86,
+          "buildSeconds": 34560,
+          "hitPoints": 36,
+          "points": 687,
+          "extras": {
+            "productionPerHour": 6390
+          }
+        },
+        {
+          "level": 28,
+          "wood": 18400,
+          "brick": 15200,
+          "iron": 18400,
+          "pop": 100,
+          "buildSeconds": 40320,
+          "hitPoints": 39,
+          "points": 824,
+          "extras": {
+            "productionPerHour": 7176
+          }
+        },
+        {
+          "level": 29,
+          "wood": 23200,
+          "brick": 19200,
+          "iron": 23200,
+          "pop": 118,
+          "buildSeconds": 46080,
+          "hitPoints": 43,
+          "points": 989,
+          "extras": {
+            "productionPerHour": 8064
+          }
+        },
+        {
+          "level": 30,
+          "wood": 28800,
+          "brick": 24000,
+          "iron": 28800,
+          "pop": 138,
+          "buildSeconds": 51840,
+          "hitPoints": 48,
+          "points": 1187,
+          "extras": {
+            "productionPerHour": 9060
+          }
+        }
+      ]
+    },
+    {
+      "id": "farm",
+      "name": "Farm",
+      "basedOn": "Farm",
+      "category": "economy",
+      "maxLevel": 30,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Smallholding",
+          "fromLevel": 1,
+          "toLevel": 7
+        },
+        {
+          "stage": 2,
+          "name": "Farmstead",
+          "fromLevel": 8,
+          "toLevel": 15
+        },
+        {
+          "stage": 3,
+          "name": "Villa rustica",
+          "fromLevel": 16,
+          "toLevel": 22
+        },
+        {
+          "stage": 4,
+          "name": "Great estate",
+          "fromLevel": 23,
+          "toLevel": 30
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 32,
+          "brick": 40,
+          "iron": 24,
+          "pop": 0,
+          "buildSeconds": 48,
+          "hitPoints": 5,
+          "points": 5,
+          "extras": {
+            "maxPopulation": 264
+          }
+        },
+        {
+          "level": 2,
+          "wood": 40,
+          "brick": 56,
+          "iron": 32,
+          "pop": 0,
+          "buildSeconds": 72,
+          "hitPoints": 6,
+          "points": 6,
+          "extras": {
+            "maxPopulation": 309
+          }
+        },
+        {
+          "level": 3,
+          "wood": 56,
+          "brick": 72,
+          "iron": 40,
+          "pop": 0,
+          "buildSeconds": 96,
+          "hitPoints": 6,
+          "points": 7,
+          "extras": {
+            "maxPopulation": 363
+          }
+        },
+        {
+          "level": 4,
+          "wood": 72,
+          "brick": 88,
+          "iron": 56,
+          "pop": 0,
+          "buildSeconds": 240,
+          "hitPoints": 7,
+          "points": 9,
+          "extras": {
+            "maxPopulation": 425
+          }
+        },
+        {
+          "level": 5,
+          "wood": 96,
+          "brick": 120,
+          "iron": 72,
+          "pop": 0,
+          "buildSeconds": 360,
+          "hitPoints": 7,
+          "points": 10,
+          "extras": {
+            "maxPopulation": 498
+          }
+        },
+        {
+          "level": 6,
+          "wood": 120,
+          "brick": 152,
+          "iron": 96,
+          "pop": 0,
+          "buildSeconds": 480,
+          "hitPoints": 8,
+          "points": 12,
+          "extras": {
+            "maxPopulation": 584
+          }
+        },
+        {
+          "level": 7,
+          "wood": 160,
+          "brick": 200,
+          "iron": 120,
+          "pop": 0,
+          "buildSeconds": 1440,
+          "hitPoints": 9,
+          "points": 15,
+          "extras": {
+            "maxPopulation": 684
+          }
+        },
+        {
+          "level": 8,
+          "wood": 208,
+          "brick": 264,
+          "iron": 160,
+          "pop": 0,
+          "buildSeconds": 1920,
+          "hitPoints": 10,
+          "points": 18,
+          "extras": {
+            "maxPopulation": 802
+          }
+        },
+        {
+          "level": 9,
+          "wood": 280,
+          "brick": 344,
+          "iron": 208,
+          "pop": 0,
+          "buildSeconds": 2400,
+          "hitPoints": 11,
+          "points": 21,
+          "extras": {
+            "maxPopulation": 941
+          }
+        },
+        {
+          "level": 10,
+          "wood": 400,
+          "brick": 480,
+          "iron": 240,
+          "pop": 0,
+          "buildSeconds": 2880,
+          "hitPoints": 12,
+          "points": 26,
+          "extras": {
+            "maxPopulation": 1102
+          }
+        },
+        {
+          "level": 11,
+          "wood": 480,
+          "brick": 560,
+          "iron": 320,
+          "pop": 0,
+          "buildSeconds": 3600,
+          "hitPoints": 13,
+          "points": 31,
+          "extras": {
+            "maxPopulation": 1293
+          }
+        },
+        {
+          "level": 12,
+          "wood": 640,
+          "brick": 800,
+          "iron": 480,
+          "pop": 0,
+          "buildSeconds": 4320,
+          "hitPoints": 14,
+          "points": 37,
+          "extras": {
+            "maxPopulation": 1515
+          }
+        },
+        {
+          "level": 13,
+          "wood": 800,
+          "brick": 1040,
+          "iron": 640,
+          "pop": 0,
+          "buildSeconds": 5040,
+          "hitPoints": 16,
+          "points": 45,
+          "extras": {
+            "maxPopulation": 1775
+          }
+        },
+        {
+          "level": 14,
+          "wood": 1040,
+          "brick": 1360,
+          "iron": 800,
+          "pop": 0,
+          "buildSeconds": 5760,
+          "hitPoints": 17,
+          "points": 53,
+          "extras": {
+            "maxPopulation": 2080
+          }
+        },
+        {
+          "level": 15,
+          "wood": 1440,
+          "brick": 1760,
+          "iron": 1040,
+          "pop": 0,
+          "buildSeconds": 7200,
+          "hitPoints": 19,
+          "points": 64,
+          "extras": {
+            "maxPopulation": 2439
+          }
+        },
+        {
+          "level": 16,
+          "wood": 1840,
+          "brick": 2320,
+          "iron": 1360,
+          "pop": 0,
+          "buildSeconds": 8640,
+          "hitPoints": 21,
+          "points": 77,
+          "extras": {
+            "maxPopulation": 2858
+          }
+        },
+        {
+          "level": 17,
+          "wood": 2400,
+          "brick": 3040,
+          "iron": 1840,
+          "pop": 0,
+          "buildSeconds": 10080,
+          "hitPoints": 23,
+          "points": 92,
+          "extras": {
+            "maxPopulation": 3351
+          }
+        },
+        {
+          "level": 18,
+          "wood": 3120,
+          "brick": 3920,
+          "iron": 2400,
+          "pop": 0,
+          "buildSeconds": 11520,
+          "hitPoints": 25,
+          "points": 111,
+          "extras": {
+            "maxPopulation": 3927
+          }
+        },
+        {
+          "level": 19,
+          "wood": 4160,
+          "brick": 5200,
+          "iron": 3120,
+          "pop": 0,
+          "buildSeconds": 14400,
+          "hitPoints": 28,
+          "points": 133,
+          "extras": {
+            "maxPopulation": 4602
+          }
+        },
+        {
+          "level": 20,
+          "wood": 5440,
+          "brick": 6800,
+          "iron": 4080,
+          "pop": 0,
+          "buildSeconds": 17280,
+          "hitPoints": 31,
+          "points": 160,
+          "extras": {
+            "maxPopulation": 5394
+          }
+        },
+        {
+          "level": 21,
+          "wood": 7120,
+          "brick": 8880,
+          "iron": 5280,
+          "pop": 0,
+          "buildSeconds": 20160,
+          "hitPoints": 34,
+          "points": 192,
+          "extras": {
+            "maxPopulation": 6323
+          }
+        },
+        {
+          "level": 22,
+          "wood": 9600,
+          "brick": 12000,
+          "iron": 7200,
+          "pop": 0,
+          "buildSeconds": 23040,
+          "hitPoints": 37,
+          "points": 230,
+          "extras": {
+            "maxPopulation": 7411
+          }
+        },
+        {
+          "level": 23,
+          "wood": 12000,
+          "brick": 15200,
+          "iron": 8800,
+          "pop": 0,
+          "buildSeconds": 28800,
+          "hitPoints": 41,
+          "points": 276,
+          "extras": {
+            "maxPopulation": 8687
+          }
+        },
+        {
+          "level": 24,
+          "wood": 16000,
+          "brick": 20000,
+          "iron": 12000,
+          "pop": 0,
+          "buildSeconds": 34560,
+          "hitPoints": 45,
+          "points": 331,
+          "extras": {
+            "maxPopulation": 10182
+          }
+        },
+        {
+          "level": 25,
+          "wood": 20800,
+          "brick": 26400,
+          "iron": 16000,
+          "pop": 0,
+          "buildSeconds": 40320,
+          "hitPoints": 49,
+          "points": 397,
+          "extras": {
+            "maxPopulation": 11934
+          }
+        },
+        {
+          "level": 26,
+          "wood": 27200,
+          "brick": 34400,
+          "iron": 20800,
+          "pop": 0,
+          "buildSeconds": 46080,
+          "hitPoints": 54,
+          "points": 477,
+          "extras": {
+            "maxPopulation": 13988
+          }
+        },
+        {
+          "level": 27,
+          "wood": 36000,
+          "brick": 44800,
+          "iron": 27200,
+          "pop": 0,
+          "buildSeconds": 51840,
+          "hitPoints": 60,
+          "points": 572,
+          "extras": {
+            "maxPopulation": 16394
+          }
+        },
+        {
+          "level": 28,
+          "wood": 47200,
+          "brick": 58400,
+          "iron": 35200,
+          "pop": 0,
+          "buildSeconds": 63360,
+          "hitPoints": 66,
+          "points": 687,
+          "extras": {
+            "maxPopulation": 19216
+          }
+        },
+        {
+          "level": 29,
+          "wood": 61600,
+          "brick": 76800,
+          "iron": 46400,
+          "pop": 0,
+          "buildSeconds": 74880,
+          "hitPoints": 72,
+          "points": 824,
+          "extras": {
+            "maxPopulation": 22524
+          }
+        },
+        {
+          "level": 30,
+          "wood": 80800,
+          "brick": 100800,
+          "iron": 60800,
+          "pop": 0,
+          "buildSeconds": 86400,
+          "hitPoints": 79,
+          "points": 989,
+          "extras": {
+            "maxPopulation": 26400
+          }
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouse",
+      "basedOn": "Warehouse",
+      "category": "economy",
+      "maxLevel": 30,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Storage shed",
+          "fromLevel": 1,
+          "toLevel": 7
+        },
+        {
+          "stage": 2,
+          "name": "Granary",
+          "fromLevel": 8,
+          "toLevel": 15
+        },
+        {
+          "stage": 3,
+          "name": "Stone horreum",
+          "fromLevel": 16,
+          "toLevel": 22
+        },
+        {
+          "stage": 4,
+          "name": "Great horreum",
+          "fromLevel": 23,
+          "toLevel": 30
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 160,
+          "brick": 152,
+          "iron": 136,
+          "pop": 0,
+          "buildSeconds": 24,
+          "hitPoints": 3,
+          "points": 6,
+          "extras": {
+            "capacity": 1125
+          }
+        },
+        {
+          "level": 2,
+          "wood": 192,
+          "brick": 184,
+          "iron": 168,
+          "pop": 0,
+          "buildSeconds": 48,
+          "hitPoints": 3,
+          "points": 7,
+          "extras": {
+            "capacity": 1383
+          }
+        },
+        {
+          "level": 3,
+          "wood": 232,
+          "brick": 224,
+          "iron": 200,
+          "pop": 0,
+          "buildSeconds": 72,
+          "hitPoints": 4,
+          "points": 9,
+          "extras": {
+            "capacity": 1701
+          }
+        },
+        {
+          "level": 4,
+          "wood": 280,
+          "brick": 272,
+          "iron": 240,
+          "pop": 0,
+          "buildSeconds": 96,
+          "hitPoints": 4,
+          "points": 10,
+          "extras": {
+            "capacity": 2091
+          }
+        },
+        {
+          "level": 5,
+          "wood": 344,
+          "brick": 328,
+          "iron": 288,
+          "pop": 0,
+          "buildSeconds": 120,
+          "hitPoints": 4,
+          "points": 12,
+          "extras": {
+            "capacity": 2571
+          }
+        },
+        {
+          "level": 6,
+          "wood": 416,
+          "brick": 392,
+          "iron": 352,
+          "pop": 0,
+          "buildSeconds": 192,
+          "hitPoints": 5,
+          "points": 15,
+          "extras": {
+            "capacity": 3161
+          }
+        },
+        {
+          "level": 7,
+          "wood": 504,
+          "brick": 480,
+          "iron": 424,
+          "pop": 0,
+          "buildSeconds": 288,
+          "hitPoints": 5,
+          "points": 18,
+          "extras": {
+            "capacity": 3886
+          }
+        },
+        {
+          "level": 8,
+          "wood": 608,
+          "brick": 576,
+          "iron": 520,
+          "pop": 0,
+          "buildSeconds": 480,
+          "hitPoints": 6,
+          "points": 21,
+          "extras": {
+            "capacity": 4778
+          }
+        },
+        {
+          "level": 9,
+          "wood": 736,
+          "brick": 696,
+          "iron": 624,
+          "pop": 0,
+          "buildSeconds": 960,
+          "hitPoints": 6,
+          "points": 26,
+          "extras": {
+            "capacity": 5875
+          }
+        },
+        {
+          "level": 10,
+          "wood": 880,
+          "brick": 880,
+          "iron": 720,
+          "pop": 0,
+          "buildSeconds": 1920,
+          "hitPoints": 7,
+          "points": 31,
+          "extras": {
+            "capacity": 7223
+          }
+        },
+        {
+          "level": 11,
+          "wood": 1040,
+          "brick": 1040,
+          "iron": 880,
+          "pop": 0,
+          "buildSeconds": 2880,
+          "hitPoints": 8,
+          "points": 37,
+          "extras": {
+            "capacity": 8880
+          }
+        },
+        {
+          "level": 12,
+          "wood": 1280,
+          "brick": 1200,
+          "iron": 1120,
+          "pop": 0,
+          "buildSeconds": 4320,
+          "hitPoints": 9,
+          "points": 45,
+          "extras": {
+            "capacity": 10918
+          }
+        },
+        {
+          "level": 13,
+          "wood": 1600,
+          "brick": 1520,
+          "iron": 1360,
+          "pop": 0,
+          "buildSeconds": 5760,
+          "hitPoints": 9,
+          "points": 53,
+          "extras": {
+            "capacity": 13424
+          }
+        },
+        {
+          "level": 14,
+          "wood": 1920,
+          "brick": 1840,
+          "iron": 1600,
+          "pop": 0,
+          "buildSeconds": 7200,
+          "hitPoints": 10,
+          "points": 64,
+          "extras": {
+            "capacity": 16504
+          }
+        },
+        {
+          "level": 15,
+          "wood": 2320,
+          "brick": 2160,
+          "iron": 2000,
+          "pop": 0,
+          "buildSeconds": 8640,
+          "hitPoints": 11,
+          "points": 77,
+          "extras": {
+            "capacity": 20292
+          }
+        },
+        {
+          "level": 16,
+          "wood": 2800,
+          "brick": 2640,
+          "iron": 2400,
+          "pop": 0,
+          "buildSeconds": 10080,
+          "hitPoints": 13,
+          "points": 92,
+          "extras": {
+            "capacity": 24949
+          }
+        },
+        {
+          "level": 17,
+          "wood": 3360,
+          "brick": 3200,
+          "iron": 2880,
+          "pop": 0,
+          "buildSeconds": 11760,
+          "hitPoints": 14,
+          "points": 111,
+          "extras": {
+            "capacity": 30674
+          }
+        },
+        {
+          "level": 18,
+          "wood": 4080,
+          "brick": 3920,
+          "iron": 3440,
+          "pop": 0,
+          "buildSeconds": 13440,
+          "hitPoints": 15,
+          "points": 133,
+          "extras": {
+            "capacity": 37713
+          }
+        },
+        {
+          "level": 19,
+          "wood": 4960,
+          "brick": 4720,
+          "iron": 4240,
+          "pop": 0,
+          "buildSeconds": 16800,
+          "hitPoints": 17,
+          "points": 160,
+          "extras": {
+            "capacity": 46369
+          }
+        },
+        {
+          "level": 20,
+          "wood": 6000,
+          "brick": 5680,
+          "iron": 5120,
+          "pop": 0,
+          "buildSeconds": 20160,
+          "hitPoints": 18,
+          "points": 192,
+          "extras": {
+            "capacity": 57009
+          }
+        },
+        {
+          "level": 21,
+          "wood": 7280,
+          "brick": 6880,
+          "iron": 6160,
+          "pop": 0,
+          "buildSeconds": 23520,
+          "hitPoints": 20,
+          "points": 230,
+          "extras": {
+            "capacity": 70093
+          }
+        },
+        {
+          "level": 22,
+          "wood": 8800,
+          "brick": 8320,
+          "iron": 7440,
+          "pop": 0,
+          "buildSeconds": 26880,
+          "hitPoints": 22,
+          "points": 276,
+          "extras": {
+            "capacity": 86180
+          }
+        },
+        {
+          "level": 23,
+          "wood": 10640,
+          "brick": 10080,
+          "iron": 9040,
+          "pop": 0,
+          "buildSeconds": 33600,
+          "hitPoints": 24,
+          "points": 331,
+          "extras": {
+            "capacity": 105957
+          }
+        },
+        {
+          "level": 24,
+          "wood": 12800,
+          "brick": 12160,
+          "iron": 10880,
+          "pop": 0,
+          "buildSeconds": 40320,
+          "hitPoints": 27,
+          "points": 397,
+          "extras": {
+            "capacity": 130273
+          }
+        },
+        {
+          "level": 25,
+          "wood": 15520,
+          "brick": 14720,
+          "iron": 13200,
+          "pop": 0,
+          "buildSeconds": 47040,
+          "hitPoints": 30,
+          "points": 477,
+          "extras": {
+            "capacity": 160170
+          }
+        },
+        {
+          "level": 26,
+          "wood": 18800,
+          "brick": 17840,
+          "iron": 16000,
+          "pop": 0,
+          "buildSeconds": 53760,
+          "hitPoints": 33,
+          "points": 572,
+          "extras": {
+            "capacity": 196928
+          }
+        },
+        {
+          "level": 27,
+          "wood": 22720,
+          "brick": 21600,
+          "iron": 19280,
+          "pop": 0,
+          "buildSeconds": 60480,
+          "hitPoints": 36,
+          "points": 687,
+          "extras": {
+            "capacity": 242121
+          }
+        },
+        {
+          "level": 28,
+          "wood": 27520,
+          "brick": 26160,
+          "iron": 23360,
+          "pop": 0,
+          "buildSeconds": 73920,
+          "hitPoints": 39,
+          "points": 824,
+          "extras": {
+            "capacity": 297687
+          }
+        },
+        {
+          "level": 29,
+          "wood": 33280,
+          "brick": 31600,
+          "iron": 28320,
+          "pop": 0,
+          "buildSeconds": 87360,
+          "hitPoints": 43,
+          "points": 989,
+          "extras": {
+            "capacity": 366004
+          }
+        },
+        {
+          "level": 30,
+          "wood": 40240,
+          "brick": 38240,
+          "iron": 34240,
+          "pop": 0,
+          "buildSeconds": 100800,
+          "hitPoints": 48,
+          "points": 1187,
+          "extras": {
+            "capacity": 450000
+          }
+        }
+      ]
+    },
+    {
+      "id": "shrine",
+      "name": "Shrine",
+      "basedOn": "Chapel",
+      "category": "faith",
+      "maxLevel": 1,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Shrine",
+          "fromLevel": 1,
+          "toLevel": 1
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 128,
+          "brick": 160,
+          "iron": 40,
+          "pop": 0,
+          "buildSeconds": 24,
+          "hitPoints": null,
+          "points": 10,
+          "extras": {
+            "faith": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "temple",
+      "name": "Temple",
+      "basedOn": "Church",
+      "category": "faith",
+      "maxLevel": 3,
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Small temple",
+          "fromLevel": 1,
+          "toLevel": 1
+        },
+        {
+          "stage": 2,
+          "name": "Temple",
+          "fromLevel": 2,
+          "toLevel": 2
+        },
+        {
+          "stage": 3,
+          "name": "Great temple",
+          "fromLevel": 3,
+          "toLevel": 3
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "wood": 12800,
+          "brick": 16000,
+          "iron": 4000,
+          "pop": 5000,
+          "buildSeconds": 17280,
+          "hitPoints": 500,
+          "points": 10,
+          "extras": {
+            "faith": 1
+          }
+        },
+        {
+          "level": 2,
+          "wood": 16000,
+          "brick": 20000,
+          "iron": 5600,
+          "pop": 1500,
+          "buildSeconds": 43200,
+          "hitPoints": 250,
+          "points": 12,
+          "extras": {
+            "faith": 1.05
+          }
+        },
+        {
+          "level": 3,
+          "wood": 20000,
+          "brick": 25600,
+          "iron": 6400,
+          "pop": 1500,
+          "buildSeconds": 69120,
+          "hitPoints": 250,
+          "points": 14,
+          "extras": {
+            "faith": 1.1
+          }
+        }
+      ]
+    }
+  ]
+}
